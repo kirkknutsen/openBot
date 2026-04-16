@@ -1,0 +1,72 @@
+{
+  "name": "China",
+  "slug": "china",
+  "url": "https://www.plonkit.net/china",
+  "sections": [
+    {
+      "heading": "China",
+      "content": []
+    },
+    {
+      "heading": "Step 1 - Identifying China",
+      "content": [
+        "All official coverage in mainland China is taken with a tripod . Objects in the image will usually have motion blur, and slightly saturated colours.",
+        "NOTE : Hong Kong and Macau both have full Google Car coverage.",
+        "A separate Plonk It guide to Hong Kong can be found here . The Macau guide can be found here .",
+        "Chinese writing consists of often complicated symbols made up of several strokes. On mainland China, you’ll typically find simplified Chinese , where the number of strokes of many symbols have been greatly reduced compared to traditional Chinese .",
+        "NOTE : Traditional Chinese is widely used in Taiwan, Hong Kong and Macau.",
+        "Chinese licence plates are blue with white text."
+      ]
+    },
+    {
+      "heading": "Step 2 - Region-specific clues",
+      "content": [
+        "Coverage in mainland China is limited to several small spots, mainly in or near major urban areas on the east coast. A significant portion of the coverage is considered hidden , which is also shown on this map. Hidden means it won’t show up on Google Maps, however you can still access it in the Map Making App .",
+        "A significant portion of the coverage was taken inside museums and can be found in many cities, however a majority of the covered museums are located in and around Beijing and Shanghai.",
+        "Ancient cities with coverage can be found along the east coast in Zhoucun , northeast of Xuzhou , in Yangzhou , west of Jiaxing and west of Zhangzhou .",
+        "Coverage taken outside in modern urban areas can be found in Beijing , Yangzhou , Shanghai , Shenzhen and Chengdu ."
+      ]
+    },
+    {
+      "heading": "Step 3 - Pinpointable coverage",
+      "content": [
+        "This section contains more in-depth descriptions of all coverage considered pinpointable in mainland China. For a complete guide to the Chinese coverage, read this document .",
+        "The Palace Museum (commonly referred to as the Forbidden City ) is a massive palace in the centre of Beijing.",
+        "By the Today Art Museum in Beijing you can find this modern urban street with several cafes and bars along the road. In front of the museum you can also find this uncanny statue .",
+        "The parking area outside Sichuan Museum in Chengdu has a lot of greenery .",
+        "The Hubei Museum in Wuhan can be recognised by its palace-like architecture with grey roofs .",
+        "The Museum of silk production in Hangzhou can be recognised by the rounded glass facade and the fountain by the front.",
+        "Shanghai Long Museum can be recognised by the boxy concrete main building .",
+        "Suzhou Museum can be recognised by the white and grey symmetric angular architecture .",
+        "The Yangzhou Museum can be recognised by the beige rounded stone building .",
+        "The ancient city of Zhoucun is the only pinpointable ancient city in China, and can be recognised by the street going straight north to south."
+      ]
+    },
+    {
+      "heading": "Step 4 - Maps and resources",
+      "content": [
+        "GeoGuessr’s own official maps are not very good, for a variety of reasons. Plonk It recommends the following maps instead:",
+        "Mainland China (official incl. hidden coverage) ( map link ) - This map contains all official coverage in Mainland China including hidden coverage.",
+        "Mainland China (official incl. hidden coverage) ( map link ) - This map contains all official coverage in Mainland China including hidden coverage.",
+        "Mainland China (official incl. hidden coverage) ( map link ) - This map contains all official coverage in Mainland China including hidden coverage.",
+        "In addition, here are some resources to help you practise China:",
+        "Complete Guide to Mainland China Trekkers ( link ) - A comprehensive guide describing every tripod on mainland China. Includes descriptions for hidden coverage.",
+        "Complete Guide to Mainland China Trekkers ( link ) - A comprehensive guide describing every tripod on mainland China. Includes descriptions for hidden coverage.",
+        "Complete Guide to Mainland China Trekkers ( link ) - A comprehensive guide describing every tripod on mainland China. Includes descriptions for hidden coverage.",
+        "To go further, Plonk It recommends the following documents created by the GeoGuessr community:",
+        "China Tips for each province ( doc link ) by Jupaoqq China Tips ( doc link ) by Jupaoqq License Plate Characters Map ( doc link ) License Plate Characters Map (detailed) ( doc link ) by Jupaoqq 河源 Meta ( doc link ) by Dumplingman",
+        "China Tips for each province ( doc link ) by Jupaoqq",
+        "China Tips for each province ( doc link ) by Jupaoqq",
+        "China Tips ( doc link ) by Jupaoqq",
+        "China Tips ( doc link ) by Jupaoqq",
+        "License Plate Characters Map ( doc link )",
+        "License Plate Characters Map ( doc link )",
+        "License Plate Characters Map (detailed) ( doc link ) by Jupaoqq",
+        "License Plate Characters Map (detailed) ( doc link ) by Jupaoqq",
+        "河源 Meta ( doc link ) by Dumplingman",
+        "河源 Meta ( doc link ) by Dumplingman",
+        "To report inaccuracies, suggest new clues or give general feedback about our content, please use this form: https://www.plonkit.net/feedback"
+      ]
+    }
+  ]
+}

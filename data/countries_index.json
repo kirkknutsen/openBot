@@ -1,0 +1,682 @@
+[
+  {
+    "name": "Botswana",
+    "slug": "botswana",
+    "url": "https://www.plonkit.net/botswana"
+  },
+  {
+    "name": "Egypt",
+    "slug": "egypt",
+    "url": "https://www.plonkit.net/egypt"
+  },
+  {
+    "name": "Eswatini",
+    "slug": "eswatini",
+    "url": "https://www.plonkit.net/eswatini"
+  },
+  {
+    "name": "Ghana",
+    "slug": "ghana",
+    "url": "https://www.plonkit.net/ghana"
+  },
+  {
+    "name": "Kenya",
+    "slug": "kenya",
+    "url": "https://www.plonkit.net/kenya"
+  },
+  {
+    "name": "Lesotho",
+    "slug": "lesotho",
+    "url": "https://www.plonkit.net/lesotho"
+  },
+  {
+    "name": "Madagascar",
+    "slug": "madagascar",
+    "url": "https://www.plonkit.net/madagascar"
+  },
+  {
+    "name": "Mali",
+    "slug": "mali",
+    "url": "https://www.plonkit.net/mali"
+  },
+  {
+    "name": "Namibia",
+    "slug": "namibia",
+    "url": "https://www.plonkit.net/namibia"
+  },
+  {
+    "name": "Nigeria",
+    "slug": "nigeria",
+    "url": "https://www.plonkit.net/nigeria"
+  },
+  {
+    "name": "Reunion",
+    "slug": "reunion",
+    "url": "https://www.plonkit.net/reunion"
+  },
+  {
+    "name": "Rwanda",
+    "slug": "rwanda",
+    "url": "https://www.plonkit.net/rwanda"
+  },
+  {
+    "name": "Senegal",
+    "slug": "senegal",
+    "url": "https://www.plonkit.net/senegal"
+  },
+  {
+    "name": "South Africa",
+    "slug": "south-africa",
+    "url": "https://www.plonkit.net/south-africa"
+  },
+  {
+    "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe",
+    "slug": "sao-tome-and-principe",
+    "url": "https://www.plonkit.net/sao-tome-and-principe"
+  },
+  {
+    "name": "Tanzania",
+    "slug": "tanzania",
+    "url": "https://www.plonkit.net/tanzania"
+  },
+  {
+    "name": "Tunisia",
+    "slug": "tunisia",
+    "url": "https://www.plonkit.net/tunisia"
+  },
+  {
+    "name": "Uganda",
+    "slug": "uganda",
+    "url": "https://www.plonkit.net/uganda"
+  },
+  {
+    "name": "Antarctica",
+    "slug": "antarctica",
+    "url": "https://www.plonkit.net/antarctica"
+  },
+  {
+    "name": "South Georgia & Sandwich Islands",
+    "slug": "south-georgia",
+    "url": "https://www.plonkit.net/south-georgia"
+  },
+  {
+    "name": "Bangladesh",
+    "slug": "bangladesh",
+    "url": "https://www.plonkit.net/bangladesh"
+  },
+  {
+    "name": "Bhutan",
+    "slug": "bhutan",
+    "url": "https://www.plonkit.net/bhutan"
+  },
+  {
+    "name": "British Indian Ocean Territory",
+    "slug": "british-indian-ocean-territory",
+    "url": "https://www.plonkit.net/british-indian-ocean-territory"
+  },
+  {
+    "name": "Cambodia",
+    "slug": "cambodia",
+    "url": "https://www.plonkit.net/cambodia"
+  },
+  {
+    "name": "China",
+    "slug": "china",
+    "url": "https://www.plonkit.net/china"
+  },
+  {
+    "name": "Cyprus",
+    "slug": "cyprus",
+    "url": "https://www.plonkit.net/cyprus"
+  },
+  {
+    "name": "Hong Kong",
+    "slug": "hong-kong",
+    "url": "https://www.plonkit.net/hong-kong"
+  },
+  {
+    "name": "India",
+    "slug": "india",
+    "url": "https://www.plonkit.net/india"
+  },
+  {
+    "name": "Indonesia",
+    "slug": "indonesia",
+    "url": "https://www.plonkit.net/indonesia"
+  },
+  {
+    "name": "Iraq",
+    "slug": "iraq",
+    "url": "https://www.plonkit.net/iraq"
+  },
+  {
+    "name": "Israel & the West Bank",
+    "slug": "israel",
+    "url": "https://www.plonkit.net/israel"
+  },
+  {
+    "name": "Japan",
+    "slug": "japan",
+    "url": "https://www.plonkit.net/japan"
+  },
+  {
+    "name": "Jordan",
+    "slug": "jordan",
+    "url": "https://www.plonkit.net/jordan"
+  },
+  {
+    "name": "Kazakhstan",
+    "slug": "kazakhstan",
+    "url": "https://www.plonkit.net/kazakhstan"
+  },
+  {
+    "name": "Kyrgyzstan",
+    "slug": "kyrgyzstan",
+    "url": "https://www.plonkit.net/kyrgyzstan"
+  },
+  {
+    "name": "Laos",
+    "slug": "laos",
+    "url": "https://www.plonkit.net/laos"
+  },
+  {
+    "name": "Lebanon",
+    "slug": "lebanon",
+    "url": "https://www.plonkit.net/lebanon"
+  },
+  {
+    "name": "Macau",
+    "slug": "macau",
+    "url": "https://www.plonkit.net/macau"
+  },
+  {
+    "name": "Malaysia",
+    "slug": "malaysia",
+    "url": "https://www.plonkit.net/malaysia"
+  },
+  {
+    "name": "Mongolia",
+    "slug": "mongolia",
+    "url": "https://www.plonkit.net/mongolia"
+  },
+  {
+    "name": "Nepal",
+    "slug": "nepal",
+    "url": "https://www.plonkit.net/nepal"
+  },
+  {
+    "name": "Oman",
+    "slug": "oman",
+    "url": "https://www.plonkit.net/oman"
+  },
+  {
+    "name": "Pakistan",
+    "slug": "pakistan",
+    "url": "https://www.plonkit.net/pakistan"
+  },
+  {
+    "name": "Philippines",
+    "slug": "philippines",
+    "url": "https://www.plonkit.net/philippines"
+  },
+  {
+    "name": "Qatar",
+    "slug": "qatar",
+    "url": "https://www.plonkit.net/qatar"
+  },
+  {
+    "name": "Singapore",
+    "slug": "singapore",
+    "url": "https://www.plonkit.net/singapore"
+  },
+  {
+    "name": "South Korea",
+    "slug": "south-korea",
+    "url": "https://www.plonkit.net/south-korea"
+  },
+  {
+    "name": "Sri Lanka",
+    "slug": "sri-lanka",
+    "url": "https://www.plonkit.net/sri-lanka"
+  },
+  {
+    "name": "Taiwan",
+    "slug": "taiwan",
+    "url": "https://www.plonkit.net/taiwan"
+  },
+  {
+    "name": "Thailand",
+    "slug": "thailand",
+    "url": "https://www.plonkit.net/thailand"
+  },
+  {
+    "name": "Turkey",
+    "slug": "turkey",
+    "url": "https://www.plonkit.net/turkey"
+  },
+  {
+    "name": "United Arab Emirates",
+    "slug": "united-arab-emirates",
+    "url": "https://www.plonkit.net/united-arab-emirates"
+  },
+  {
+    "name": "Vietnam",
+    "slug": "vietnam",
+    "url": "https://www.plonkit.net/vietnam"
+  },
+  {
+    "name": "Albania",
+    "slug": "albania",
+    "url": "https://www.plonkit.net/albania"
+  },
+  {
+    "name": "Andorra",
+    "slug": "andorra",
+    "url": "https://www.plonkit.net/andorra"
+  },
+  {
+    "name": "Austria",
+    "slug": "austria",
+    "url": "https://www.plonkit.net/austria"
+  },
+  {
+    "name": "Azores",
+    "slug": "azores",
+    "url": "https://www.plonkit.net/azores"
+  },
+  {
+    "name": "Belarus",
+    "slug": "belarus",
+    "url": "https://www.plonkit.net/belarus"
+  },
+  {
+    "name": "Belgium",
+    "slug": "belgium",
+    "url": "https://www.plonkit.net/belgium"
+  },
+  {
+    "name": "Bulgaria",
+    "slug": "bulgaria",
+    "url": "https://www.plonkit.net/bulgaria"
+  },
+  {
+    "name": "Croatia",
+    "slug": "croatia",
+    "url": "https://www.plonkit.net/croatia"
+  },
+  {
+    "name": "Czechia",
+    "slug": "czechia",
+    "url": "https://www.plonkit.net/czechia"
+  },
+  {
+    "name": "Denmark",
+    "slug": "denmark",
+    "url": "https://www.plonkit.net/denmark"
+  },
+  {
+    "name": "Estonia",
+    "slug": "estonia",
+    "url": "https://www.plonkit.net/estonia"
+  },
+  {
+    "name": "Faroe Islands",
+    "slug": "faroe-islands",
+    "url": "https://www.plonkit.net/faroe-islands"
+  },
+  {
+    "name": "Finland",
+    "slug": "finland",
+    "url": "https://www.plonkit.net/finland"
+  },
+  {
+    "name": "France",
+    "slug": "france",
+    "url": "https://www.plonkit.net/france"
+  },
+  {
+    "name": "Germany",
+    "slug": "germany",
+    "url": "https://www.plonkit.net/germany"
+  },
+  {
+    "name": "Gibraltar",
+    "slug": "gibraltar",
+    "url": "https://www.plonkit.net/gibraltar"
+  },
+  {
+    "name": "Greece",
+    "slug": "greece",
+    "url": "https://www.plonkit.net/greece"
+  },
+  {
+    "name": "Hungary",
+    "slug": "hungary",
+    "url": "https://www.plonkit.net/hungary"
+  },
+  {
+    "name": "Iceland",
+    "slug": "iceland",
+    "url": "https://www.plonkit.net/iceland"
+  },
+  {
+    "name": "Ireland",
+    "slug": "ireland",
+    "url": "https://www.plonkit.net/ireland"
+  },
+  {
+    "name": "Isle of Man",
+    "slug": "isle-of-man",
+    "url": "https://www.plonkit.net/isle-of-man"
+  },
+  {
+    "name": "Italy",
+    "slug": "italy",
+    "url": "https://www.plonkit.net/italy"
+  },
+  {
+    "name": "Jersey",
+    "slug": "jersey",
+    "url": "https://www.plonkit.net/jersey"
+  },
+  {
+    "name": "Latvia",
+    "slug": "latvia",
+    "url": "https://www.plonkit.net/latvia"
+  },
+  {
+    "name": "Liechtenstein",
+    "slug": "liechtenstein",
+    "url": "https://www.plonkit.net/liechtenstein"
+  },
+  {
+    "name": "Lithuania",
+    "slug": "lithuania",
+    "url": "https://www.plonkit.net/lithuania"
+  },
+  {
+    "name": "Luxembourg",
+    "slug": "luxembourg",
+    "url": "https://www.plonkit.net/luxembourg"
+  },
+  {
+    "name": "Madeira",
+    "slug": "madeira",
+    "url": "https://www.plonkit.net/madeira"
+  },
+  {
+    "name": "Malta",
+    "slug": "malta",
+    "url": "https://www.plonkit.net/malta"
+  },
+  {
+    "name": "Monaco",
+    "slug": "monaco",
+    "url": "https://www.plonkit.net/monaco"
+  },
+  {
+    "name": "Montenegro",
+    "slug": "montenegro",
+    "url": "https://www.plonkit.net/montenegro"
+  },
+  {
+    "name": "Netherlands",
+    "slug": "netherlands",
+    "url": "https://www.plonkit.net/netherlands"
+  },
+  {
+    "name": "North Macedonia",
+    "slug": "north-macedonia",
+    "url": "https://www.plonkit.net/north-macedonia"
+  },
+  {
+    "name": "Norway",
+    "slug": "norway",
+    "url": "https://www.plonkit.net/norway"
+  },
+  {
+    "name": "Poland",
+    "slug": "poland",
+    "url": "https://www.plonkit.net/poland"
+  },
+  {
+    "name": "Portugal",
+    "slug": "portugal",
+    "url": "https://www.plonkit.net/portugal"
+  },
+  {
+    "name": "Romania",
+    "slug": "romania",
+    "url": "https://www.plonkit.net/romania"
+  },
+  {
+    "name": "Russia",
+    "slug": "russia",
+    "url": "https://www.plonkit.net/russia"
+  },
+  {
+    "name": "San Marino",
+    "slug": "san-marino",
+    "url": "https://www.plonkit.net/san-marino"
+  },
+  {
+    "name": "Serbia",
+    "slug": "serbia",
+    "url": "https://www.plonkit.net/serbia"
+  },
+  {
+    "name": "Slovakia",
+    "slug": "slovakia",
+    "url": "https://www.plonkit.net/slovakia"
+  },
+  {
+    "name": "Slovenia",
+    "slug": "slovenia",
+    "url": "https://www.plonkit.net/slovenia"
+  },
+  {
+    "name": "Spain",
+    "slug": "spain",
+    "url": "https://www.plonkit.net/spain"
+  },
+  {
+    "name": "Svalbard",
+    "slug": "svalbard",
+    "url": "https://www.plonkit.net/svalbard"
+  },
+  {
+    "name": "Sweden",
+    "slug": "sweden",
+    "url": "https://www.plonkit.net/sweden"
+  },
+  {
+    "name": "Switzerland",
+    "slug": "switzerland",
+    "url": "https://www.plonkit.net/switzerland"
+  },
+  {
+    "name": "Ukraine",
+    "slug": "ukraine",
+    "url": "https://www.plonkit.net/ukraine"
+  },
+  {
+    "name": "United Kingdom",
+    "slug": "united-kingdom",
+    "url": "https://www.plonkit.net/united-kingdom"
+  },
+  {
+    "name": "Alaska",
+    "slug": "alaska",
+    "url": "https://www.plonkit.net/alaska"
+  },
+  {
+    "name": "Bermuda",
+    "slug": "bermuda",
+    "url": "https://www.plonkit.net/bermuda"
+  },
+  {
+    "name": "Canada",
+    "slug": "canada",
+    "url": "https://www.plonkit.net/canada"
+  },
+  {
+    "name": "Costa Rica",
+    "slug": "costa-rica",
+    "url": "https://www.plonkit.net/costa-rica"
+  },
+  {
+    "name": "Dominican Republic",
+    "slug": "dominican-republic",
+    "url": "https://www.plonkit.net/dominican-republic"
+  },
+  {
+    "name": "Greenland",
+    "slug": "greenland",
+    "url": "https://www.plonkit.net/greenland"
+  },
+  {
+    "name": "Guatemala",
+    "slug": "guatemala",
+    "url": "https://www.plonkit.net/guatemala"
+  },
+  {
+    "name": "Hawaii",
+    "slug": "hawaii",
+    "url": "https://www.plonkit.net/hawaii"
+  },
+  {
+    "name": "Martinique",
+    "slug": "martinique",
+    "url": "https://www.plonkit.net/martinique"
+  },
+  {
+    "name": "Mexico",
+    "slug": "mexico",
+    "url": "https://www.plonkit.net/mexico"
+  },
+  {
+    "name": "Panama",
+    "slug": "panama",
+    "url": "https://www.plonkit.net/panama"
+  },
+  {
+    "name": "Puerto Rico",
+    "slug": "puerto-rico",
+    "url": "https://www.plonkit.net/puerto-rico"
+  },
+  {
+    "name": "Saint Pierre and Miquelon",
+    "slug": "saint-pierre-and-miquelon",
+    "url": "https://www.plonkit.net/saint-pierre-and-miquelon"
+  },
+  {
+    "name": "US Minor Outlying Islands",
+    "slug": "us-minor-outlying-islands",
+    "url": "https://www.plonkit.net/us-minor-outlying-islands"
+  },
+  {
+    "name": "US Virgin Islands",
+    "slug": "us-virgin-islands",
+    "url": "https://www.plonkit.net/us-virgin-islands"
+  },
+  {
+    "name": "United States of America",
+    "slug": "united-states-of-america",
+    "url": "https://www.plonkit.net/united-states-of-america"
+  },
+  {
+    "name": "American Samoa",
+    "slug": "american-samoa",
+    "url": "https://www.plonkit.net/american-samoa"
+  },
+  {
+    "name": "Australia",
+    "slug": "australia",
+    "url": "https://www.plonkit.net/australia"
+  },
+  {
+    "name": "Christmas Island",
+    "slug": "christmas-island",
+    "url": "https://www.plonkit.net/christmas-island"
+  },
+  {
+    "name": "Cocos Islands",
+    "slug": "cocos-islands",
+    "url": "https://www.plonkit.net/cocos-islands"
+  },
+  {
+    "name": "Guam",
+    "slug": "guam",
+    "url": "https://www.plonkit.net/guam"
+  },
+  {
+    "name": "New Zealand",
+    "slug": "new-zealand",
+    "url": "https://www.plonkit.net/new-zealand"
+  },
+  {
+    "name": "Northern Mariana Islands",
+    "slug": "northern-mariana-islands",
+    "url": "https://www.plonkit.net/northern-mariana-islands"
+  },
+  {
+    "name": "Pitcairn Islands",
+    "slug": "pitcairn-islands",
+    "url": "https://www.plonkit.net/pitcairn-islands"
+  },
+  {
+    "name": "Vanuatu",
+    "slug": "vanuatu",
+    "url": "https://www.plonkit.net/vanuatu"
+  },
+  {
+    "name": "Argentina",
+    "slug": "argentina",
+    "url": "https://www.plonkit.net/argentina"
+  },
+  {
+    "name": "Bolivia",
+    "slug": "bolivia",
+    "url": "https://www.plonkit.net/bolivia"
+  },
+  {
+    "name": "Brazil",
+    "slug": "brazil",
+    "url": "https://www.plonkit.net/brazil"
+  },
+  {
+    "name": "Chile",
+    "slug": "chile",
+    "url": "https://www.plonkit.net/chile"
+  },
+  {
+    "name": "Colombia",
+    "slug": "colombia",
+    "url": "https://www.plonkit.net/colombia"
+  },
+  {
+    "name": "Cura\u00e7ao",
+    "slug": "curacao",
+    "url": "https://www.plonkit.net/curacao"
+  },
+  {
+    "name": "Ecuador",
+    "slug": "ecuador",
+    "url": "https://www.plonkit.net/ecuador"
+  },
+  {
+    "name": "Falkland Islands",
+    "slug": "falkland-islands",
+    "url": "https://www.plonkit.net/falkland-islands"
+  },
+  {
+    "name": "Peru",
+    "slug": "peru",
+    "url": "https://www.plonkit.net/peru"
+  },
+  {
+    "name": "Uruguay",
+    "slug": "uruguay",
+    "url": "https://www.plonkit.net/uruguay"
+  }
+]
